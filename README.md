@@ -14,5 +14,5 @@ O labirinto é gerado aleatoriamente a cada nível (algoritmo de backtracking).
 
 ## Como rodar localmente
 
-Basta abrir o arquivo `maze_game.html` no navegador.
+Basta abrir o arquivo `https://mazeaneith.netlify.app` no navegador.
 
