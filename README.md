@@ -1,4 +1,4 @@
-abirinto
+Labirinto
 
 Jogo de labirinto para navegador, em um único arquivo HTML, sem dependências.
 
