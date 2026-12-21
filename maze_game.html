@@ -146,7 +146,7 @@ function newLevel() {
   running = true;
   playing = false;
   hint.textContent = 'Clique no ponto verde para começar';
-  tries++;
+  tries = 0;
   triesEl.textContent = tries;
   levelEl.textContent = level;
   overlay.classList.remove('show');
@@ -178,6 +178,8 @@ function resetLevel() {
   player.x = start.x;
   player.y = start.y;
   flash = 12;
+  tries++;
+  triesEl.textContent = tries;
 }
 
 function draw() {
